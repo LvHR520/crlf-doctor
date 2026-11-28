@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crlf-doctor"
+version = "0.1.0"
+description = "Find and fix LF line endings that silently break Windows .vbs / .ps1 / .bat scripts"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "LvHR520" }]
+keywords = ["crlf", "line-endings", "windows", "vbscript", "powershell", "batch"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/LvHR520/crlf-doctor"
+Issues = "https://github.com/LvHR520/crlf-doctor/issues"
+
+[project.scripts]
+crlf-doctor = "crlf_doctor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
