@@ -1,5 +1,7 @@
 # crlf-doctor
 
+**English:** `crlf-doctor` finds and fixes LF line endings that silently break Windows `.vbs` / `.ps1` / `.bat` scripts — one command, zero dependencies, CI-ready.
+
 > 双击没反应、脚本一跑就报错，可能只是换行符被改成了 LF。
 
 ![演示：检查出两个坏脚本，修好，再检查通过](docs/demo.gif)
